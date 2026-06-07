@@ -1,38 +1,134 @@
-.App {
+body {
+  margin: 0;
+  font-family: "Segoe UI", sans-serif;
+  background: #f5edf8;
+}
+
+.app {
+  padding: 30px;
   text-align: center;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+h1 {
+  color: #5f5570;
+  margin-bottom: 5px;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+.subtitulo {
+  color: #81758f;
+  margin-bottom: 35px;
 }
 
-.App-header {
-  background-color: #282c34;
-  min-height: 100vh;
+.busca-container {
   display: flex;
-  flex-direction: column;
-  align-items: center;
   justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
+  margin-bottom: 35px;
 }
 
-.App-link {
-  color: #61dafb;
+.busca {
+  width: 650px;
+  max-width: 90%;
+
+  padding: 14px 20px;
+
+  border: none;
+  border-radius: 15px;
+
+  background: white;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+
+  font-size: 15px;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.estatisticas {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+
+  flex-wrap: wrap;
+
+  margin-bottom: 40px;
+}
+
+.box {
+  width: 125px;
+
+  background: #ffffff;
+
+  border-radius: 18px;
+
+  padding: 18px 10px;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.box h2 {
+  margin: 0;
+
+  color: #5f5570;
+
+  font-size: 22px;
+}
+
+.box p {
+  margin-top: 8px;
+
+  color: #7a6f89;
+
+  font-size: 13px;
+}
+
+.acoes {
+  display: flex;
+  justify-content: center;
+
+  gap: 10px;
+
+  margin-bottom: 40px;
+}
+
+.acoes input {
+  width: 450px;
+
+  padding: 12px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: white;
+
+  box-shadow: 0 4px 12px rgba(0,0,0,.08);
+}
+
+.acoes button {
+  padding: 12px 22px;
+
+  border: none;
+  border-radius: 12px;
+
+  background: #d8c1f2;
+
+  color: #4d4360;
+  font-weight: 600;
+
+  cursor: pointer;
+}
+
+.acoes button:hover {
+  background: #ccb0ee;
+}
+
+.titulo-biblioteca {
+  color: #5f5570;
+  margin-bottom: 30px;
+}
+
+.galeria {
+  display: flex;
+  justify-content: center;
+
+  gap: 30px;
+
+  flex-wrap: wrap;
 }
